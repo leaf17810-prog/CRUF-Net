@@ -12,15 +12,15 @@ This repository provides the model, training and evaluation scripts, dataset ada
 
 ## Motivation
 
-![CRUF-Net motivation](docs/images/figure1_motivation.png)
+![DeepSfP, TransSfP and CRUF-Net use polarization and geometric cues at different stages](docs/images/figure1_motivation.png)
 
-**Figure 1.** Changing observations motivate conditional reconstruction and selective fusion of base and candidate normal estimates.
+**Figure 1.** DeepSfP concatenates polarization images and normal priors at the input. TransSfP weights prior features by confidence. CRUF-Net uses predicted normals and polarization descriptors to guide reconstruction, then blends two normal estimates at each pixel.
 
 ## Framework
 
-![CRUF-Net framework](docs/images/figure2_framework.png)
+![Multiscale encoder, feature pyramid, two stages of conditional reconstruction and full-resolution fusion](docs/images/figure2_framework.png)
 
-**Figure 2.** Context encoding, feature pyramid fusion, progressive reconstruction, and utility-guided output fusion.
+**Figure 2.** The decoder applies a CRU at quarter and half resolution. UGF blends the upsampled half-resolution normal with a full-resolution candidate. Four of the eight descriptor channels are shown.
 
 ## Installation
 

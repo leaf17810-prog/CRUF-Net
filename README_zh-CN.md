@@ -12,9 +12,13 @@ CRUF-Net 从偏振观测估计表面法向。条件重建单元（CRU）通过�
 
 ## 研究动机与框架
 
-![图 1：研究动机](docs/images/figure1_motivation.png)
+![DeepSfP、TransSfP 和 CRUF-Net 在不同阶段使用偏振与几何信息](docs/images/figure1_motivation.png)
 
-![图 2：网络框架](docs/images/figure2_framework.png)
+**图 1**　DeepSfP 在输入端拼接偏振图像与法向先验。TransSfP 根据置信度对先验特征加权。CRUF-Net 利用预测法向和偏振描述子引导重建，再逐像素融合两种法向估计。
+
+![多尺度编码器、特征金字塔、两个尺度的条件重建与全分辨率融合](docs/images/figure2_framework.png)
+
+**图 2**　解码器在四分之一和二分之一分辨率下分别使用 CRU。UGF 将上采样后的半分辨率法向与全分辨率候选法向融合。图中仅展示 8 个描述子通道中的 4 个。
 
 ## 安装
 
